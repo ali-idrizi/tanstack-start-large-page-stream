@@ -1,0 +1,27 @@
+{
+  "name": "large-page-stream",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev --host 0.0.0.0",
+    "build": "vite build",
+    "start": "node ./.output/server/index.mjs"
+  },
+  "dependencies": {
+    "@tanstack/query-async-storage-persister": "^5.90.14",
+    "@tanstack/react-query": "^5.90.12",
+    "@tanstack/react-query-persist-client": "^5.90.14",
+    "@tanstack/react-router": "^1.141.2",
+    "@tanstack/react-router-ssr-query": "^1.141.2",
+    "@tanstack/react-start": "^1.141.3",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@tanstack/nitro-v2-vite-plugin": "^1.141.0",
+    "@tanstack/react-start": "^1.141.3",
+    "@vitejs/plugin-react": "^5.0.4",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12"
+  }
+}
